@@ -1,0 +1,21 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+language: pt-BR
+reviews:
+  profile: assertive
+  auto_review:
+    enabled: true
+  path_filters:
+    - "!**/node_modules/**"
+    - "!**/*.pdf"
+    - "!**/*.{jpg,jpeg,png,webp}"
+  path_instructions:
+    - path: "portfolio/**/*.{ts,tsx}"
+      instructions: >-
+        Next 15 e React 19. Verifique tipos, componentes de cliente desnecessários,
+        acessibilidade (nomes de links e botões, foco, alvos de 44px), respeito a
+        prefers-reduced-motion e vazamento de listeners em animações. Conteúdo deve vir
+        de lib/data.ts, sem dados inventados.
+    - path: "portfolio/**/*.css"
+      instructions: >-
+        Cores, fontes e espaçamentos devem usar tokens. Aponte valores soltos,
+        duplicação e quebras em 390px, 768px e 1440px.
